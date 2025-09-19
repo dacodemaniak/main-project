@@ -1,0 +1,23 @@
+{
+  "name": "main-project",
+  "version": "1.0.0",
+  "description": "Test intégration subtree",
+  "main": "src/main.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+ssh://git@github.com/dacodemaniak/main-project.git"
+  },
+  "keywords": [
+    "git",
+    "subtree"
+  ],
+  "author": "Aelion <jean-luc.aubert@aelion.fr>",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/dacodemaniak/main-project/issues"
+  },
+  "homepage": "https://github.com/dacodemaniak/main-project#readme"
+}
